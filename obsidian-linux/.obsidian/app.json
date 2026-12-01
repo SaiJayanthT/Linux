@@ -1,0 +1,7 @@
+{
+  "readableLineLength": false,
+  "attachmentFolderPath": "./Attachments",
+  "newLinkFormat": "absolute",
+  "alwaysUpdateLinks": true,
+  "newFileLocation": "current"
+}
